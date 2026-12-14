@@ -17,7 +17,7 @@ public class MovieList
     {
         foreach (Movie moie in movies)
         {
-            if (movie.Title == title)
+            if (movie.Title.Equals(title,StringComparisonOrdinalIgnoreCase))
             {
                 movie. IsWatched=true;
                 return true;
